@@ -1,0 +1,18 @@
+/* Valores del tema Horizon_Clece (Theme Designer) usados en F001 */
+:root {
+    --sapBrandColor: #3759c1;
+    --sapHighlightColor: #002159;
+    --sapBaseColor: #fff;
+    --sapShellColor: #fff;
+    --sapBackgroundColor: #f5f6f7;
+    --sapTextColor: #1d2d3e;
+    --sapLinkColor: #002159;
+    --sapSelectedColor: #002159;
+    --sapHoverColor: #eaecee;
+    --sapActiveColor: #dee2e5;
+    --sapTitleColor: #1d2d3e;
+    --sapContent_FocusColor: #0032a5;
+    --sapContent_BusyColor: #002159;
+    --sapContent_IconColor: #1d2d3e;
+    --sapElement_BorderCornerRadius: .75rem;
+}

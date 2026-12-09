@@ -1,0 +1,6 @@
+userId,fullName,puesto_code,centro_code,servicio,location
+1001,Ana García López,JC01,C001,Limpieza Edificios,Madrid
+1002,Luis Martín Pérez,JC01,C002,Limpieza Edificios,Sevilla
+1003,María Fernández Ruiz,JC02,C003,SAD Gijón,Gijón
+1004,Carlos Sánchez Gil,JC02,C003,SAD Gijón,Gijón
+1005,Lucía Romero Díaz,JC03,C004,Comedores Madrid,Madrid

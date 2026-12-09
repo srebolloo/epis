@@ -1,0 +1,3 @@
+employee_userId,epi_externalCode,tipo,entregado,fechaEntrega,fechaCaducidad,unidades,asignadoPor,asignadoEn
+1003,1,BASICA,true,2026-03-25,2027-03-25,1,alice,2026-03-25T10:00:00Z
+1003,4,ESPECIFICA,false,,,,alice,2026-03-25T10:00:00Z
